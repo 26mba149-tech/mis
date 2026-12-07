@@ -1,0 +1,6 @@
+{
+  "name": "PassVault - College Gate Entry & Exit Management System",
+  "description": "Unified campus gate access management system with RBAC for Students, Admins/Wardens, and Gate Guards. Features automated same-day passes, multi-day leaves with parent OTP, visitor passes with ID verification, live camera QR/OTP scanning, and a 3-strikes late curfew fine engine.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
